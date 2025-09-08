@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Free Web tutorials">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="John Doe">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="reset.css" media="all">
+    <link rel="stylesheet" href="styles.css" media="screen">
+    <link rel="stylesheet" href="layout.css" media="screen">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+    <header>
+        <h1>Cyril's homepage</h1>
+        <div id="currentTime"><span>5/09/2024</span><span> 6:49 p.m.</span></div>
+    </header>
+    <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="misc.html">misc</a></li>
+            </ul>
+    </nav>
+    <main>
+       
+            <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.</p>
+        
+    </main>
+    <form action="https://bsuacad.buffalostate.edu/~nageles/form.php" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required><br><br>
+          
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required><br><br>
+          
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone"><br><br>
+        </fieldset>
+        
+        <fieldset>
+          <legend>Preferences</legend>
+          <label><input type="checkbox" name="preference" value="option1"> interested</label><br>
+          <label><input type="checkbox" name="preference" value="option2"> not-interested</label><br><br>
+          
+          <label><input type="radio" name="Information" value="need more information"> need more information</label><br>
+          <label><input type="radio" name="Information" value="satisfied "> satisfied</label><br><br>
+        </fieldset>
+        
+        <fieldset>
+          <legend>Message</legend>
+          <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+        </fieldset>
+        
+        <input type="submit" value="Submit">
+      </form>
+    <footer>
+        &copy; Cyril Asante's webpage 2024
+    </footer>
+</body>
+
+</html>

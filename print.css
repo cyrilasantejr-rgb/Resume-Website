@@ -1,0 +1,30 @@
+@media print {
+body {
+    font-size: 12pt; /* Adjust font size for better readability when printed */
+}
+
+header, nav, footer {
+    display: none; /* Hide header, navigation, and footer when printing */
+}
+
+main {
+    margin: 0; /* Remove any margin for main content */
+}
+
+p {
+    margin-bottom: 1em; /* Add space between paragraphs for better readability */
+}
+.container {
+    position: relative; /* Ensure the container acts as a reference for absolute positioning */
+    width: 25%;
+    height: 25vh; /* Adjust the height according to your layout */
+  }
+  
+ 
+  
+  /* Define the state when the video is moved to the top left */
+  .container:hover .video {
+    top: 0;
+    left: 0;
+  }
+}

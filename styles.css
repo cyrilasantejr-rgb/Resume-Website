@@ -1,0 +1,138 @@
+@charset "utf-8";
+/*
+ash grey #BAC1B8
+Ucla Blue #2274A5
+imperial red #FF4242 
+olive green #5f634F
+Van Dyke #523F38
+*/
+/*font face*/
+@font-face {
+    font-family: Anta;
+    src: url("Anta-Regular.ttf") format("truetype");
+}
+h1 {
+    font-family: 'Anta', Arial, sans-serif; /* Use custom font first, then fallback to Arial or sans-serif */
+  }
+
+html {
+    background-image: url('background.jpg'); /* Replace 'background.jpg' with the path to your image */
+    background-size: cover; /* Cover the entire background */
+    background-position: center; /* Center the background image */
+}
+
+.gradient-element {
+    background-image: linear-gradient(to bottom, #ffcccc, #ff9999); /* Adjust colors as needed */
+    /* Other styles for your element */
+    padding: 20px; /* Example padding */
+    border: 1px solid #ccc; /* Example border */
+}
+
+.transformed-element {
+    transform: rotate(45deg); /* Adjust the value to control the degree of rotation */
+    /* Other styles for your element */
+    width: 100px; /* Example width */
+    height: 100px; /* Example height */
+    background-color: #ffcc00; /* Example background color */
+}
+
+body {
+    background-color: orange;
+    border: 2px solid black;
+    border-radius: 8px;
+    color: grey; /* Changed from 'ash grey' */
+}
+
+a:link,
+a:visited {
+    color: #2274A5 ;
+}
+
+a:active,
+a:hover {
+    color: #5f634F;
+}
+a{
+    transition: color 3s;
+}
+
+.rounded-element {
+    border-radius: 10px; /* Adjust the value to control the roundness of the corners */
+    /* Other styles for your element */
+    background-color: #f0f0f0; /* Example background color */
+    padding: 20px; /* Example padding */
+    border: 1px solid #ccc; /* Example border */
+}
+
+.shadow-element {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Adjust the values to control the shadow */
+    /* Other styles for your element */
+    background-color: black ; /* Example background color */
+    padding: 20px; /* Example padding */
+    border: 1px solid black; /* Added missing semicolon */
+}
+
+/* General table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 10px outset black;
+}
+
+/* Caption styling */
+caption {
+    color: black;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* Header row styling */
+thead th {
+    background-color: #2274A5;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+thead td {
+    background-color: white;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Body row styling */
+tbody th {
+    background-color: #f2f2f2;
+    border: 1px solid white;
+    padding: 8px;
+    text-align: center;
+}
+
+tbody td {
+    background-color: #5f634F;
+    color: white;
+    border: 1px solid white;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Alternate row background color */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Highlight current day */
+thead th:nth-child(n+2):nth-child(-n+8) {
+    background-color: #ffc107;
+}
+
+/* Highlight current time */
+tbody th:first-child {
+    background-color: #2274A5;
+    color: white;
+}
+video {
+    max-width: 300px;
+}
+
